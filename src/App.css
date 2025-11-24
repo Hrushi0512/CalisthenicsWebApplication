@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('https://e0.pxfuel.com/wallpapers/344/921/desktop-wallpaper-fitness-gym-black.jpg'); /* Replace 'your-background-image-url.jpg' with the path to your image */
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* Set the height to 100% of the viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Add additional styles for other elements in your app if needed */
+
+

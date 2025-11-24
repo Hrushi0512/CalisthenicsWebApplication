@@ -1,0 +1,39 @@
+/* Container for Home content */
+.home-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+    color: white; /* Set text color to white */
+}
+  
+p{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 400; /* Set font weight here */
+    font-style: normal;
+}
+/* Animation for heading */
+.home-title {
+    opacity: 0; /* Initially invisible */
+    animation: fadeIn 1s forwards;
+    color:rgb(227, 80, 80) /* Apply fadeIn animation */
+}
+  
+/* Animation for paragraph */
+.home-paragraph {
+    opacity: 0; /* Initially invisible */
+    animation: fadeIn 1s forwards; /* Apply fadeIn animation */
+    animation-delay: 0.5s; /* Delay the animation */
+}
+  
+/* Keyframes for fadeIn animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
